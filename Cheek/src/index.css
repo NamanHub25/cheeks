@@ -1,0 +1,99 @@
+@import "tailwindcss";
+/* Cheeks paper texture */
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+
+  background-image: url("/images/grain.svg");
+  background-repeat: repeat;
+
+  opacity: 0.035;
+  pointer-events: none;
+}
+
+/* Accessible keyboard navigation */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #b95c43;
+  outline-offset: 5px;
+}
+
+/* Prevent unwanted horizontal scrolling */
+
+html,
+body {
+  overflow-x: clip;
+}
+
+@theme {
+  --color-ivory: #fff8f1;
+  --color-peach: #ffd5bd;
+  --color-apricot: #f4a88d;
+  --color-terracotta: #b95c43;
+  --color-espresso: #332824;
+  --color-muted-brown: #745449;
+
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #332824;
+  background-color: #fff8f1;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #f4a88d;
+  color: #332824;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff8f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d9a58d;
+  border-radius: 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
